@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irtaza Graphics Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo"><b>My Portfolio</b></div>
+    <ul>
+      <li><a href="#">Logos</a></li>
+      <li><a href="#">Thumbnails</a></li>
+      <li><a href="#">Posters</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>IRTAZA</h1>
+    <h2>Graphics</h2>
+    <p>Welcome to my portfolio</p>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio">
+    <div class="card"><img src="https://Images/logo1.png300x180" alt=""><h3>Logo Design 1</h3></div>
+    <div class="card"><img src="https://Images/logo2.png300x180" alt=""><h3>Logo Design 2</h3></div>
+    <div class="card"><img src="https://Images/logo3.png300x180" alt=""><h3>Logo Design 3</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Thumbnail 1</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Thumbnail 2</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Thumbnail 3</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Poster Design 1</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Poster Design 2</h3></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180" alt=""><h3>Poster Design 3</h3></div>
+  </section>
+
+  <!-- ✅ Contact Section (Only Formspree) -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/xandyyve" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+</html>

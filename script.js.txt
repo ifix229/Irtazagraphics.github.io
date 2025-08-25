@@ -1,0 +1,31 @@
+// Portfolio Card Hover Animation
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card => {
+  card.addEventListener('mouseover', () => {
+    card.style.transform = "scale(1.08)";
+  });
+  card.addEventListener('mouseout', () => {
+    card.style.transform = "scale(1)";
+  });
+});
+
+// Contact Form Submission with Formspree
+const form = document.querySelector('form');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  fetch(form.action, {
+    method: "POST",
+    body: new FormData(form),
+    headers: { 'Accept': 'application/json' }
+  }).then(response => {
+    if (response.ok) {
+      alert("✅ Thank you! Your message has been sent.");
+      form.reset();
+    } else {
+      alert("❌ Oops! Something went wrong.");
+    }
+  }).catch(() => {
+    alert("⚠️ Network error. Please try again.");
+  });
+});
